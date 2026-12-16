@@ -3,7 +3,7 @@
 **AI Engineer · LegalTech Builder · Business Process Automation Specialist**  
 📍 Based in **Brussels, Belgium**
 
-I bridge **15+ years of legal expertise** with **hands-on AI & data engineering**—translating complex European regulatory frameworks (EU AI Act, GDPR, ISO/IEC 42001) and operational bottlenecks into deterministic software, RAG pipelines, and automated workflows.
+I bridge **15+ years of legal expertise** with **hands-on AI & data engineering**, translating complex European regulatory frameworks (EU AI Act, GDPR, ISO/IEC 42001, etc.) and operational bottlenecks into deterministic software, RAG pipelines, and automated workflows.
 
 ---
 
@@ -44,6 +44,6 @@ An end-to-end AI governance and regulatory compliance platform built for Europea
 
 ### 🤝 Let's Connect
 
-* 💼 **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/andrii-fomichov-73928642/) *(replace with your LinkedIn URL)*
-* 📧 **Email:** fomichov.andriy@gmail.com *(replace with your preferred contact email)*
+* 💼 **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/andrii-fomichov-73928642/)
+* 📧 **Email:** fomichov.andriy@gmail.com
 * 🌍 **Location:** Brussels, Belgium (Open to AI engineering, LegalTech, and automation consulting collaborations)
